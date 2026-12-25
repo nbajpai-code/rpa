@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rpakit-ops"
+version = "1.0.0"
+description = "RPA & Intelligent Document Processing ROI Calculator and Unattended Bot Queue Auditor"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+rpakit-cli = "rpakit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rpakit*"]
